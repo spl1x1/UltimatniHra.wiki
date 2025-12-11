@@ -162,25 +162,6 @@ Deklarace tříd a funkcí:
 
 ---
 
-## Příspěvek do projektu
-
-Pokud chceš přispět do projektu, sleduj tyto pokyny:
-
-1. **Fork** repozitáře
-2. Vytvoř **feature branch** (`git checkout -b feature/nova-funkcnost`)
-3. Commituj své změny (`git commit -m 'Přidej novou funkcnost'`)
-4. Push na branch (`git push origin feature/nova-funkcnost`)
-5. Otevři **Pull Request**
-
-### Coding standards
-
-- Používej camelCase pro proměnné a metody
-- Používej PascalCase pro třídy
-- Dokumentuj komplexní funkce
-- Pis komentáře v češtině nebo angličtině
-
----
-
 ## Užitečné zdroje
 
 ### Dokumentace
@@ -204,14 +185,3 @@ Pokud chceš přispět do projektu, sleduj tyto pokyny:
 - [RmlUI](https://github.com/mikke89/RmlUi)
 - [FreeType](https://download.savannah.gnu.org/releases/freetype/)
 - [Lua](https://github.com/coopeeo/lua-cmake-fork)
-
----
-
-## 📞 Kontakt a dotazy
-
-Máš dotazy nebo nápady? Otevři **Issue** v repozitáři!
-
----
-
-**Poslední aktualizace**: 2025-12-11  
-**Licence**:  Viz LICENSE soubor v repozitáři
