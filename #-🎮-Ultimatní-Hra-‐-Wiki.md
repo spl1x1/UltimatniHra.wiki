@@ -34,9 +34,9 @@ Vítej v dokumentaci projektu **Ultimatní Hra**!  Jedná se o semestrální pro
 
 | Technologie | Účel | Verze |
 |---|---|---|
-| **C++** | Hlavní programovací jazyk | 97. 5% kódu |
-| **SDL 2** | Grafika a vstup | - |
-| **CMake** | Build systém | 2% konfigurace |
+| **C++** | Hlavní programovací jazyk | - |
+| **SDL 3** | Grafika a vstup | - |
+| **CMake** | Build systém | - |
 | **RmlUI** | UI framework | - |
 | **Lua** | Skriptování | - |
 | **FreeType** | Renderování fontů | - |
