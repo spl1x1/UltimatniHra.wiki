@@ -38,7 +38,7 @@ Vítej v dokumentaci projektu **Ultimatní Hra**!  Jedná se o semestrální pro
 | **SDL 3** | Grafika a vstup | - |
 | **CMake** | Build systém | - |
 | **RmlUI** | UI framework | - |
-| **Lua** | Skriptování | - |
+| **Lua** | Skriptování UI| - |
 | **FreeType** | Renderování fontů | - |
 | **SDL_image** | Načítání obrázků | - |
 
