@@ -19,7 +19,7 @@ public:
     virtual structureType getType() const = 0;
     virtual int getId() const = 0;
     virtual void Tick(float deltaTime) = 0;
-    virtual void render(SDL_Renderer& windowRenderer, SDL_FRect& cameraRectangle,
+    virtual void Render(SDL_Renderer& windowRenderer, SDL_FRect& cameraRectangle,
                        std::unordered_map<std::string, SDL_Texture*>& textures) const = 0;
 };
 ```
@@ -28,7 +28,7 @@ public:
 - `getType()` - Vrací typ struktury z enumu `structureType`
 - `getId()` - Vrací unikátní ID struktury přidělené serverem
 - `Tick(float deltaTime)` - Aktualizuje stav struktury (animace, logika)
-- `render(...)` - Vykresluje strukturu na obrazovku
+- `Render(...)` - Vykresluje strukturu na obrazovku
 
 ---
 
